@@ -1,0 +1,3 @@
+Política de Privacidade – GPT Analista Comercial
+
+Este GPT não coleta, armazena ou compartilha dados pessoais de usuários. Todas as informações inseridas são processadas apenas durante a sessão de uso e não são mantidas pelo desenvolvedor. O GPT utiliza recursos da plataforma OpenAI, que possui suas próprias práticas de privacidade. O desenvolvedor não recebe, armazena ou processa dados fora do ambiente do GPT. O uso deste GPT implica concordância com essas condições.
